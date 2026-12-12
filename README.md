@@ -27,7 +27,7 @@ Six SQLite tables: `patients`, `medical_history`, `medications`, `prescriptions`
 ## Run
 ```bash
 git clone https://github.com/mohamedomustafam-ux/MediGuard.git
-cd <repository-folder>
+cd MediGuard
 pip install -r requirements.txt
 streamlit run app.py
 ```
